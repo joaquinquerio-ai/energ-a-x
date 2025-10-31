@@ -1,0 +1,79 @@
+:root {
+  --brand: #ff8c00;
+  --bg: #0f0f0f;
+  --card: #171717;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: #eee;
+  font-family: Inter, system-ui, Arial, sans-serif;
+}
+
+a {
+  color: var(--brand);
+}
+
+.navbar-brand {
+  font-weight: 800;
+  color: var(--brand)!important;
+}
+
+.hero {
+  background: url('../assets/img/banner.jpg') center/cover no-repeat;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* 🔧 Ajuste: solo mueve la frase sin bajar el título */
+.hero-content p {
+  margin-top: 100px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #222;
+}
+
+.card-title {
+  color: var(--brand);
+}
+
+.btn-primary {
+  background: var(--brand);
+  border: var(--brand);
+}
+
+.search-input {
+  max-width: 420px;
+}
+
+.footer {
+  background: #080808;
+  padding: 20px 0;
+  color: #bbb;
+}
+
+.cart-badge {
+  background: #ff3b00;
+  color: white;
+  padding: 2px 7px;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.product-img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.back-home {
+  margin-top: 15px;
+}
